@@ -4,7 +4,7 @@ A chocolate sales workbook cleaned and analysed in Excel. It covers 315 orders p
 
 ## Files
 
-- [Download the project workbook (xlsx)](https://github.com/user-attachments/files/36048977/3-Chocolate_Sales_Analysis.xlsx) - the Excel file itself, hosted as a GitHub download rather than as a file in this repository.
+- [Download the project workbook (xlsx)](https://github.com/roaaashraf77/Chocolate-Sales-Analysis/releases/download/v1.0/Chocolate_Sales_Analysis.xlsx) - the Excel file itself, attached to the [v1.0 release](https://github.com/roaaashraf77/Chocolate-Sales-Analysis/releases/tag/v1.0) rather than committed into this repository.
 
 ## The data
 
@@ -25,6 +25,7 @@ The `Data` sheet holds one row per order: order ID, salesperson, location, produ
 - Split the order date into day, month and year, and calculated total sales as unit price × units.
 - Added a Sales Level flag (1 when an order is above the overall average order value) and a zero-value check column.
 - Answered the questions on a `Questions` sheet and added a `Sales Performance` chart sheet.
+- Turned the `Data` range into an Excel table called `Sales_Data`, so every formula uses table column names instead of cell ranges.
 
 ## Tools
 
