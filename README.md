@@ -2,6 +2,10 @@
 
 A chocolate sales workbook cleaned and analysed in Excel. It covers 315 orders placed between January and November 2023, with the order data tidied, a few calculated columns added, and a set of business questions answered on a separate sheet.
 
+## Files
+
+- [Download the project workbook (xlsx)](https://github.com/user-attachments/files/36048977/3-Chocolate_Sales_Analysis.xlsx) - the Excel file itself, hosted as a GitHub download rather than as a file in this repository.
+
 ## The data
 
 The `Data` sheet holds one row per order: order ID, salesperson, location, product, unit price, units sold, order date and total sales. There are 315 orders, 22 products, 10 salespeople and 6 locations. The workbook does not record where the original sales file came from.
